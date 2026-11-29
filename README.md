@@ -116,7 +116,7 @@ cp VkLayer_fsr4.json ~/.local/share/vulkan/implicit_layer.d/
 ```
 Use
 ```
-F4_MV=1 ./your-game
+F4_MV=1 ./your-game *more robust harder the older your hardware
 ```
 # or
 ```
