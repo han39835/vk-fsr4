@@ -138,7 +138,7 @@ Not a Proton/Wine workaround
 Not a PE/DLL loader
 Not a single-game mod
 Not the FSR4 engine itself (that's the FFX SDK, vendored as a submodule)
-Frame Generation
+ * COULD BE * Frame Generation in rdna2 or rdna 2 multi setups.*** PAY ATTENTION
 FSR Frame Generation 4.0.2 (ML) requires RDNA4. The build auto-disables frame generation asset embedding when the plan file is absent. FSR 4 temporal upscaling (both modes above) is unaffected.
 ```
 Status
