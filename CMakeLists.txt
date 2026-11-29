@@ -193,6 +193,7 @@ if(FFG4_EMBED_ASSETS AND CMAKE_SYSTEM_NAME STREQUAL "Linux")
         set(FFG4_EMBED_ASSETS OFF)
     endif()
 endif()
+if(FFG4_EMBED_ASSETS AND CMAKE_SYSTEM_NAME STREQUAL "Linux")       # ← ADD THIS LINE
     execute_process(
         COMMAND "${Python3_EXECUTABLE}" "${CMAKE_SOURCE_DIR}/tools/assets/embed-framegeneration.py"
             "${FFG4_ASSET_ROOT}" "${FSR4_GENERATED}"
