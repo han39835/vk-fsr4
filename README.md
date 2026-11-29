@@ -3,7 +3,7 @@
 ```FSR4 WITHOUT Directx or Target GAME Client/Engine menu! AND THEN w/framegen vectors```
 
 **If you're on RDNA2, frame generation does not exist in any game menu.
-This is the only path to it on Linux without a game update.**
+This is the only path to AMD FrameGen in that case on Linux without a game update.**
 
 FSR 4 Spatial&Temporal layer that is compiled with users hardware config.  Turn on and off with ENV VAR. ML 4.0+ wont need this, yet. RDNA2-4 can use this or VERY SPECIFICALLY if you have dual vulkan device group that you have "honed properly."  Your Rig/BUILD will find your GPU capabilites and create two environment variables.  (if you have new GPU your probably not reading this anyway)
 
@@ -60,7 +60,7 @@ This layer:
 - Supports RDNA2 through RDNA4 (RDNA4 untested by author)
 
 If you're on RDNA2, frame generation is not available in any game
-menu. This is the only path to it on Linux without a game update.   
+menu. This is the only path to AMD FrameGen on Linux without a game update.   
 
 ## Two modes
 
