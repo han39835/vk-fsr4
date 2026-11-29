@@ -145,7 +145,8 @@ THIS MEANS AMD on AMD even at rx 6600 is MULTITHREADED till otherwise discerned 
 i8-2 is now IMPLICIT to SMP.
 
 PAY ATTENTION
-FSR Frame Generation 4.0.2 (ML) requires RDNA4. The build auto-disables frame generation asset embedding when the plan file is absent (i.e. you dont have RedStone irl metal WMMA). FSR 4 temporal upscaling (both modes above) is unaffected.
+FSR Frame Generation 4.0.2 (ML) requires RDNA4. The build auto-disables frame generation asset embedding when the plan file is absent (i.e. you dont have RedStone irl metal WMMA). FSR 4 temporal
+upscaling (both modes above) is unaffected.
 ```
 Status
 ```Tested:```
