@@ -142,7 +142,7 @@ Frame Generation
 FSR Frame Generation 4.0.2 (ML) requires RDNA4. The build auto-disables frame generation asset embedding when the plan file is absent. FSR 4 temporal upscaling (both modes above) is unaffected.
 ```
 Status
-```Tested: RDNA 2 (6600 XT), RDNA 3 (7800 XT) on Linux native Vulkan
+```Tested: RDNA 2 (6600 XT), RDNA 3 (7800 XT) on Linux native Vulkan, VM windows 11 PRO, and Windows 11 pro adrenaline.   WORKS but "IN WINE, PROTON, VM (windows), etc YOU MUST BE SERIALIZED IN RDNA ORDER OR YOU WILL BORK Dx 9-12 API before GAME LAUNCH.
 Untested: NVIDIA, Intel, other AMD architectures
 MV fingerprinting tuned to TSR (Unreal Engine 4/5) descriptor set layouts. Other upscalers may or may not match.
 License
