@@ -14,7 +14,7 @@ FSR 4 Spatial and Temporal layer that is BUILT with YOUR hardware you turn on an
 
 *EDIT* 
 
-!!!If you want to DUALGPU TWO REDSTONE CARDS... this SHOULD SERIALIZE RENDER card and REDSTONE (WMMA MATRIX BEYOND 16^3) in ADhoc Vulkan open compositors.!!!
+!!!If you want to DUALGPU TWO CARDS... this SHOULD SERIALIZE RENDER card and REDSTONE (WMMA MATRIX [rdna 3/4+] BEYOND 16^3 [3+]) in ADhoc Vulkan open compositors.!!!
 ``` FOR EXAMPLE if your trying to SPOOF LINEAR ADHOC FOR PROTON```
 
 ## Why this exists
