@@ -140,7 +140,7 @@ Not a single-game mod
 Not the FSR4 engine itself (that's the FFX SDK, vendored as a submodule)
 *** Could be Frame Generation in rdna2+***
 ** or rdna 2+(3/4) multi setups.***
-RENDER on 6600xt WILL WMMA on a 7600xt.... with this. BUT YOU MUST SET IT UP TO NOT CONFLICT as "Dx" might do the same.
+RENDER on 6600xt WILL WMMA on a 7600xt.... with this. BUT YOU MUST SET IT UP TO NOT CONFLICT as "Dx" might "lineraly" or have x2 of 30 server TICK rate... or your "hurting" yourself.
 
 PAY ATTENTION
 FSR Frame Generation 4.0.2 (ML) requires RDNA4. The build auto-disables frame generation asset embedding when the plan file is absent. FSR 4 temporal upscaling (both modes above) is unaffected.
