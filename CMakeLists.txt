@@ -188,11 +188,11 @@ set_target_properties(amd_fidelityfx_framegeneration_vk PROPERTIES
     PREFIX "" POSITION_INDEPENDENT_CODE ON
     CXX_VISIBILITY_PRESET hidden VISIBILITY_INLINES_HIDDEN YES)
 if(FFG4_EMBED_ASSETS AND CMAKE_SYSTEM_NAME STREQUAL "Linux")
-    if(NOT EXISTS "${FFG4_ASSET_ROOT}/manifest.json")
-        message(FATAL_ERROR
-            "Frame Generation assets are missing. Run tools/setup.py --dll /path/to/dlls, "
-            "or configure with -DFFG4_EMBED_ASSETS=OFF and set FFG4_VK_ASSET_ROOT at runtime.")
+    if(NOT EXISTS "${FFG4_ASSET_ROOT}/fg-plan.json")
+        message(STATUS "Frame Generation RDNA4+ plan not found; disabling FFG4_EMBED_ASSETS.")
+        set(FFG4_EMBED_ASSETS OFF)
     endif()
+endif()
     execute_process(
         COMMAND "${Python3_EXECUTABLE}" "${CMAKE_SOURCE_DIR}/tools/assets/embed-framegeneration.py"
             "${FFG4_ASSET_ROOT}" "${FSR4_GENERATED}"
