@@ -4,7 +4,7 @@
 **If you're on RDNA2, frame generation does not exist in any game menu.
 This is the only path to it on Linux without a game update.**
 
-FSR 4 Spatial and Temporal layer that is BUILT with YOUR hardware you turn on and off with ENV VAR. One env var flag(or the other) with no game integration or injection.  Your Rig/BUILD will find your GPU capabilites and create two environment variables.  (if you have new GPU your probably not reading this anyway)
+FSR 4 Spatial&Temporal layer that is compiled with users hardware config.  Turn on and off with ENV VAR. ML 4.0+ wont need this, yet. RDNA2-4 can use this or VERY SPECIFICALLY if you have dual vulkan device group that you have "honed properly."  Your Rig/BUILD will find your GPU capabilites and create two environment variables.  (if you have new GPU your probably not reading this anyway)
 
 ```#1 a SPATIAL FSR4 that will work on PRE RX 6600 ( or at least "some" )```
 
