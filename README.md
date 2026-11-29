@@ -151,3 +151,4 @@ MV fingerprinting tuned to TSR (Unreal Engine 4/5) descriptor set layouts. Other
 License
 GPL-3.0. See LICENSE and THIRD_PARTY_NOTICES.md.
 ```
+JooQQer with BRAVE AI help MADE this.
