@@ -152,7 +152,7 @@ upscaling (both modes above) is unaffected.
 ```
 Status
 ```Tested:```
-RDNA 2 (6600 XT), RDNA 3 (7800 XT) on Linux native Vulkan, VM windows 11 PRO, and Windows 11 pro w adrenaline AMD overlay roughly 25.xxx.   WORKS but "IN WINE, PROTON, VM (windows), etc YOU MUST BE SERIALIZED IN RDNA ORDER OR YOU WILL BORK Dx 9-12 API before GAME LAUNCH.  i.e. "SERIALIZED CROSSFIRE REQUIRES Dx "linear pipe" for EAC" for example.
+RDNA 2 (6600 XT), RDNA 3 (7800 XT) on Linux native Vulkan, VM windows 11 PRO, and Windows 11 pro w adrenaline AMD overlay roughly 25.xxx.   WORKS but "IN WINE, PROTON, VM (windows), etc YOU MUST BE SERIALIZED IN RDNA ORDER OR YOU WILL BORK Dx 9-12 API before GAME LAUNCH.  i.e. "SERIALIZED CROSSFIRE REQUIRES Dx "linear pipe" for EAC" for example. (not even considering the windows driver siging type stuff)
 
 ```Untested:```
 NVIDIA, Intel, other AMD architectures
