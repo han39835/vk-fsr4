@@ -9,8 +9,24 @@ FSR 4 Spatial&Temporal layer that is compiled with users hardware config.  Turn 
 
 ```#1 a SPATIAL FSR4 that will work on PRE RX 6600 ( or at least "some" )```
 
-```#2 a TEMPORAL FSR4 that IS based on GENERIC TSR with FRAME GEN "ie" AFMF 1/2+ and REDSTONE but with caveats.
-(i built the REPO to hopefully work for FSR4 REDSTONE cards at least but if you have it native you dont need a layer)
+```#2 a TEMPORAL FSR4 that IS based on GENERIC TSR with FRAME GEN "ie" AFMF 1/2+ and REDSTONE but with caveats.```
+
+(i built the REPO to hopefully work for FSR4 REDSTONE cards at least but if you have it native you arent looking for this anyway)
+THE CAVEAT IS if YOU have 1 CARD it will WORK BUT YOU HAVE TO UNDERSTAND WHAT IS OCCURING
+
+U HAVE 2 CARDS 
+
+YOUR FIRST CARD MUST BE RDNA EARLIEST
+YOUR SECOND CARD MUST BE RDNA LATEST......
+FSR WILL NOW REPLACE ALL NATIVE INSTRUCTION SETS IF YOU SET THE FLAG........
+
+THIS IS INTENDED FOR VULKAN GAMES WITHOUT dx12 EAC or dx12 VULKAN and DLSS options
+
+THE REAL COOL PART IS:
+```VULKAN with 2 cards is INTRISICALLY FASTER THAN DLSS```
+IT DOESNT MATTER IF THEY ARE ANGRY.... BECAUSE THEY DOUBLE TEAMED US WITH INTEL...... THEY ARE F'd.
+
+YOU CAN REPLACE LINE 1 WITH DLSS... YOU CANNOT REPLACE LINE 1
 
 *EDIT* 
 
