@@ -1,51 +1,42 @@
-# vk-fsr4
-
+vk-fsr4
 FSR 4 in any Vulkan game on Linux. One env var. No game integration.
 
-## Why this exists
+Why this exists
+FSR 4 is opt-in per game. If the developer didn't integrate it, it's not in the binary. Your card can do FSR 4, but the game menu doesn't offer it.
 
-FSR 4 is opt-in per game. If the developer didn't integrate it, it's not in
-the binary. Your card can do FSR 4, but the game menu doesn't offer it.
+This layer makes that choice irrelevant. It grabs the motion vectors the game is already producing for its own upscaler (TSR, etc.), normalizes them into FSR 4's input format, and dispatches FSR 4 temporal reconstruction directly. The game doesn't know it's happening.
 
-This layer makes that choice irrelevant. It grabs the motion vectors the game
-is *already* producing for its own upscaler (TSR, etc.), normalizes them into
-FSR 4's input format, and dispatches FSR 4 temporal reconstruction directly.
-The game doesn't know it's happening.
+Two modes
+Flag	What it does	When to use
+F4_LAYER=1	Spatial FSR 4 on the final image	Any Vulkan game
+F4_MV=1	Extracts + normalizes MVs → FSR 4 temporal	Games using TSR (most Unreal Engine titles)
 
-## Two modes
+F4_MV=1 is the sharper option. F4_LAYER=1 is the fallback that works everywhere.
 
-| Flag | What it does | When to use |
-|---|---|---|
-| `F4_LAYER=1` | Spatial FSR 4 on the final image | Any Vulkan game |
-| `F4_MV=1` | Extracts + normalizes MVs → FSR 4 temporal | Games using TSR (most Unreal Engine titles) |
-
-`F4_MV=1` is the sharper option. `F4_LAYER=1` is the fallback that works
-everywhere.
-
-## Requirements
-
-- AMD RDNA 2+ (6600 XT, 7600, 7800 XT, 7900 XTX, etc.)
-- Mesa RADV, Vulkan 1.3, `shaderInt8`, `shaderIntegerDotProduct`
-- C++ compiler (GCC 14+ or Clang 16+), CMake 3.22+
-
-## Build
-
-```bash
+Requirements
+AMD RDNA 2+ (6600 XT, 7600, 7800 XT, 7900 XTX, etc.)
+Mesa RADV, Vulkan 1.3, shaderInt8, shaderIntegerDotProduct
+C++ compiler (GCC 14+ or Clang 16+), CMake 3.22+
+Build
 git clone --recurse-submodules https://github.com/han39835/vk-fsr4
 cd vk-fsr4
 cmake -B build
-cmake --build build -j$(nproc)   
+cmake --build build -j$(nproc)
+
+Output: build/amd_fidelityfx_upscaler_vk.so
 
 Install
+System-wide:
+
 sudo cp build/amd_fidelityfx_upscaler_vk.so /usr/local/lib/
 sudo cp VkLayer_fsr4.json /usr/local/share/vulkan/implicit_layer.d/
 
-Or per-user (no sudo):
+Per-user (no sudo):
 
 mkdir -p ~/.local/share/vulkan/implicit_layer.d
 cp build/amd_fidelityfx_upscaler_vk.so ~/.local/share/f4-layer/
 cp VkLayer_fsr4.json ~/.local/share/vulkan/implicit_layer.d/
-# Edit the json: change library_path to ~/.local/share/f4-layer/amd_fidelityfx_upscaler_vk.so
+# Edit the json: change library_path to your .so location
 
 Use
 F4_MV=1 ./your-game
@@ -60,8 +51,7 @@ Reads descriptor sets, finds motion vectors
 Normalizes them into FSR 4's expected input contract
 Dispatches FSR 4 INT8/INT8-2 SPIR-V on your GPU
 Passes everything else through untouched
-The engine auto-selects INT8+WMMA (RDNA 3) or INT8-2+ALU (RDNA 2) based
-on GPU capabilities. No manual selection.
+The engine auto-selects INT8+WMMA (RDNA 3) or INT8-2+ALU (RDNA 2) based on GPU capabilities. No manual selection.
 
 What this is NOT
 Not a GPU driver (uses Mesa RADV)
@@ -70,12 +60,11 @@ Not a PE/DLL loader
 Not a single-game mod
 Not the FSR4 engine itself (that's the FFX SDK, vendored as a submodule)
 Frame Generation
-FSR Frame Generation 4.0.2 (ML) requires RDNA4. The build auto-disables
-frame generation asset embedding when the plan file is absent. FSR 4
-temporal upscaling (both modes above) is unaffected.
+FSR Frame Generation 4.0.2 (ML) requires RDNA4. The build auto-disables frame generation asset embedding when the plan file is absent. FSR 4 temporal upscaling (both modes above) is unaffected.
 
 Status
 Tested: RDNA 2 (6600 XT), RDNA 3 (7800 XT) on Linux native Vulkan
 Untested: NVIDIA, Intel, other AMD architectures
-MV fingerprinting tuned to TSR (Unreal Engine 4/5) descriptor set layouts.
-Other upscalers may or may not match.
+MV fingerprinting tuned to TSR (Unreal Engine 4/5) descriptor set layouts. Other upscalers may or may not match.
+License
+GPL-3.0. See LICENSE and THIRD_PARTY_NOTICES.md.
