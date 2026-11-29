@@ -16,10 +16,11 @@ FSR 4 Spatial&Temporal layer that is compiled with users hardware config.  Turn 
 
 THE CAVEAT IS if YOU have 1 CARD it will WORK BUT YOU HAVE TO UNDERSTAND WHAT IS OCCURING
 
-U HAVE 2 CARDS 
+U may have 2 cards.
 
-YOUR FIRST CARD MUST BE RDNA EARLIEST
-YOUR SECOND CARD MUST BE RDNA LATEST......
+RNDA(2) lowest must be card 1 to spoof windows. (proton type stuff)
+YOUR COMPOSITOR CARD MUST BE YOUR BEST WMMA 'i.e. redstone AMD or DLSS latest NVIDIA'
+
 FSR WILL NOW REPLACE ALL NATIVE INSTRUCTION SETS IF YOU SET THE FLAG........
 
 THIS IS INTENDED FOR VULKAN GAMES WITHOUT dx12 EAC or dx12 VULKAN and DLSS options
