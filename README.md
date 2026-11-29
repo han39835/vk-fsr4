@@ -140,7 +140,9 @@ Not a single-game mod
 Not the FSR4 engine itself (that's the FFX SDK, vendored as a submodule)
 *** Could be Frame Generation in rdna2+***
 ** or rdna 2+(3/4) multi setups.***
-RENDER on 6600xt WILL WMMA on a 7600xt;however, YOU MUST setup as "Dx" might "linearly" or have x2 of 30 server TICK rate (60fps at BASE CARD) to achieve parity.  This means that DLSS in the SAME LOAD to OUTPUT is /2.  SERVER tick RATE will NEVER EVER EVER EVER depend on DLSS without a PROPRIETARY GATE. THIS MEANS AMD on AMD even at rx 6600 is MULTITHREADED till otherwise discerned because i8-2 is now IMPLICIT to SMP.
+RENDER on 6600xt WILL WMMA on a 7600xt;however, YOU MUST setup as "Dx" might "linearly" or have x2 of 30 server TICK rate (60fps at BASE CARD) to achieve parity.  This means that DLSS in the SAME LOAD to OUTPUT is /2.  SERVER tick RATE will NEVER EVER EVER EVER depend on DLSS without a PROPRIETARY GATE.
+THIS MEANS AMD on AMD even at rx 6600 is MULTITHREADED till otherwise discerned because
+i8-2 is now IMPLICIT to SMP.
 
 PAY ATTENTION
 FSR Frame Generation 4.0.2 (ML) requires RDNA4. The build auto-disables frame generation asset embedding when the plan file is absent. FSR 4 temporal upscaling (both modes above) is unaffected.
