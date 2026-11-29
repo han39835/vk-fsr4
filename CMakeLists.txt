@@ -426,3 +426,12 @@ if(FSR4_BUILD_UPSCALER AND MSVC)
     set_property(TARGET fsr4_assets fsr4_runtime amd_fidelityfx_upscaler_vk
         PROPERTY MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
 endif()
+# ─── Vulkan implicit layer ───
+add_library(vk_layer_fsr4 SHARED layer/vk_layer_fsr4.cpp)
+target_include_directories(vk_layer_fsr4 PRIVATE
+    /usr/include
+    ${CMAKE_SOURCE_DIR}/src/provider)
+target_link_libraries(vk_layer_fsr4 PRIVATE dl)
+set_target_properties(vk_layer_fsr4 PROPERTIES
+    PREFIX "lib"
+    OUTPUT_NAME "vk_layer_fsr4")   
