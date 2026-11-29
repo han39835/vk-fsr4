@@ -12,6 +12,8 @@ FSR 4 Spatial&Temporal layer that is compiled with users hardware config.  Turn 
 ```#2 a TEMPORAL FSR4 that IS based on GENERIC TSR with FRAME GEN "ie" AFMF 1/2+ and REDSTONE but with caveats.```
 
 (i built the REPO to hopefully work for FSR4 REDSTONE cards at least but if you have it native you arent looking for this anyway)
+
+
 THE CAVEAT IS if YOU have 1 CARD it will WORK BUT YOU HAVE TO UNDERSTAND WHAT IS OCCURING
 
 U HAVE 2 CARDS 
