@@ -6,6 +6,8 @@ FSR 4 Spatial and Temporal layer that is BUILT with YOUR hardware you turn on an
 #2 a TEMPORAL FSR4 that IS based on GENERIC TSR with FRAME GEN "ie" AFMF 1/2+ but NOT REDSTONE ML FrameGEN
 (i built the REPO to hopefully work for FSR4 REDSTONE cards at least but if you have it native you dont need a layer)
 
+*EDIT* if you want to DUALGPU TWO REDSTONE CARDS... this SHOULD SERIALIZE RENDER card and REDSTONE (WMMA MATRIX BEYOND 16^3) in ADhoc Vulkan open compositors.
+
 ## Why this exists
 
 FSR 4 is opt-in per game. If the developer didn't integrate it, it's not in the binary. Your card can do FSR 4, but the game menu doesn't offer it.
