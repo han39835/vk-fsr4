@@ -17,6 +17,25 @@ FSR 4 is opt-in per game. If the developer didn't integrate it, it's not in the 
 
 This layer makes that choice irrelevant. It grabs the motion vectors the game is *already* producing for its own upscaler (TSR, etc.), normalizes them into FSR 4's input format, and dispatches FSR 4 temporal reconstruction directly. The game doesn't know it's happening.
 
+## What you actually get
+
+On Windows, AMD's Adrenalin driver ships FSR 4 (temporal upscaling +
+ML frame generation). Mesa's RADV doesn't. Same card, same game,
+different quality.
+
+AFMF frame generation already exists on Linux as a separate open-source
+layer. But it's basic AFMF — not 2.0, and it doesn't use INT8-2.
+
+This layer:
+
+- FSR 4 temporal upscaling (INT8/INT8-2) on any Vulkan game with TSR
+- AFMF 2.0 with INT8-2 on both sides of the pipeline
+- Dual GPU / hybrid support (i8-2 dispatched to both devices)
+- Supports RDNA2 through RDNA4 (RDNA4 untested by author)
+
+If you're on RDNA2, frame generation is not available in any game
+menu. This is the only path to it on Linux without a game update.   
+
 ## Two modes
 
 | Flag | What it does | When to use |
