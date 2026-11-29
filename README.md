@@ -4,8 +4,10 @@ FSR 4 Spatial and Temporal layer that is BUILT with YOUR hardware you turn on an
 
 FSR4 WITHOUT Dx or CLIENT/ENGINE MENU!
 
-#1 a SPATIAL FSR4 that will work on PRE RX 6600 ( or at least "some" )
-#2 a TEMPORAL FSR4 that IS based on GENERIC TSR with FRAME GEN "ie" AFMF 1/2+ but NOT REDSTONE ML FrameGEN
+```#1 a SPATIAL FSR4 that will work on PRE RX 6600 ( or at least "some" )
+```
+```#2 a TEMPORAL FSR4 that IS based on GENERIC TSR with FRAME GEN "ie" AFMF 1/2+ but NOT REDSTONE ML FrameGEN
+```
 (i built the REPO to hopefully work for FSR4 REDSTONE cards at least but if you have it native you dont need a layer)
 
 *EDIT* 
