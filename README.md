@@ -143,7 +143,7 @@ FSR Frame Generation 4.0.2 (ML) requires RDNA4. The build auto-disables frame ge
 ```
 Status
 ```Tested:```
-RDNA 2 (6600 XT), RDNA 3 (7800 XT) on Linux native Vulkan, VM windows 11 PRO, and Windows 11 pro w adrenaline AMD overlay roughly 25.xxx.   WORKS but "IN WINE, PROTON, VM (windows), etc YOU MUST BE SERIALIZED IN RDNA ORDER OR YOU WILL BORK Dx 9-12 API before GAME LAUNCH.
+RDNA 2 (6600 XT), RDNA 3 (7800 XT) on Linux native Vulkan, VM windows 11 PRO, and Windows 11 pro w adrenaline AMD overlay roughly 25.xxx.   WORKS but "IN WINE, PROTON, VM (windows), etc YOU MUST BE SERIALIZED IN RDNA ORDER OR YOU WILL BORK Dx 9-12 API before GAME LAUNCH.  i.e. "SERIALIZED CROSSFIRE REQUIRES Dx "linear pipe" for EAC" for example.
 
 ```Untested:```
 NVIDIA, Intel, other AMD architectures
