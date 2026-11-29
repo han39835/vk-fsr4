@@ -9,8 +9,7 @@ FSR 4 Spatial&Temporal layer that is compiled with users hardware config.  Turn 
 
 ```#1 a SPATIAL FSR4 that will work on PRE RX 6600 ( or at least "some" )```
 
-```#2 a TEMPORAL FSR4 that IS based on GENERIC TSR with FRAME GEN "ie" AFMF 1/2+ but NOT REDSTONE ML FrameGEN BUT SHOULD PROPERLY USE THEM IF I DID THE PART I CANNOT TEST PROPERLY```
-
+```#2 a TEMPORAL FSR4 that IS based on GENERIC TSR with FRAME GEN "ie" AFMF 1/2+ and REDSTONE but with caveats.
 (i built the REPO to hopefully work for FSR4 REDSTONE cards at least but if you have it native you dont need a layer)
 
 *EDIT* 
