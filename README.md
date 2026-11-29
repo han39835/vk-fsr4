@@ -1,6 +1,6 @@
 # vk-fsr4
 
-FSR 4 Spatial and Temporal layer that is BUILT with YOUR hardware you turn on and off with ENV VAR. One env var. No game integration or injection.  Your BUILD will find your GPU capabilites and create two environment variables.
+FSR 4 Spatial and Temporal layer that is BUILT with YOUR hardware you turn on and off with ENV VAR. One env var flag(or the other) with no game integration or injection.  Your Rig/BUILD will find your GPU capabilites and create two environment variables.  (if you have new GPU your probably not reading this anyway)
 
 #1 a SPATIAL FSR4 that will work on PRE RX 6600 ( or at least "some" )
 #2 a TEMPORAL FSR4 that IS based on GENERIC TSR with FRAME GEN "ie" AFMF 1/2+ but NOT REDSTONE ML FrameGEN
