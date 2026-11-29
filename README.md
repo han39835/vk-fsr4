@@ -13,7 +13,7 @@ F4_MV=1	Extracts + normalizes MVs → FSR 4 temporal	Games using TSR (most Unrea
 
 F4_MV=1 is the sharper option. F4_LAYER=1 is the fallback that works everywhere.
 
-Requirements
+```Requirements
 AMD RDNA 2+ (6600 XT, 7600, 7800 XT, 7900 XTX, etc.)
 Mesa RADV, Vulkan 1.3, shaderInt8, shaderIntegerDotProduct
 C++ compiler (GCC 14+ or Clang 16+), CMake 3.22+
@@ -52,7 +52,7 @@ Normalizes them into FSR 4's expected input contract
 Dispatches FSR 4 INT8/INT8-2 SPIR-V on your GPU
 Passes everything else through untouched
 The engine auto-selects INT8+WMMA (RDNA 3) or INT8-2+ALU (RDNA 2) based on GPU capabilities. No manual selection.
-
+```
 What this is NOT
 Not a GPU driver (uses Mesa RADV)
 Not a Proton/Wine workaround
@@ -61,7 +61,7 @@ Not a single-game mod
 Not the FSR4 engine itself (that's the FFX SDK, vendored as a submodule)
 Frame Generation
 FSR Frame Generation 4.0.2 (ML) requires RDNA4. The build auto-disables frame generation asset embedding when the plan file is absent. FSR 4 temporal upscaling (both modes above) is unaffected.
-
+```
 Status
 Tested: RDNA 2 (6600 XT), RDNA 3 (7800 XT) on Linux native Vulkan
 Untested: NVIDIA, Intel, other AMD architectures
