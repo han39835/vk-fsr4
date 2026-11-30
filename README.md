@@ -162,4 +162,6 @@ License
 GPL-3.0. See LICENSE and THIRD_PARTY_NOTICES.md.
 ```
 JooQQer with BRAVE AI help MAKE this.
-also starcitizen testing and if necessary VM to OS vulkan bridge or something?  just if anyone is paying attention down here.
+also starcitizen testing and if necessary VM to OS vulkan bridge or something?
+just if anyone is paying attention down here.
+```
