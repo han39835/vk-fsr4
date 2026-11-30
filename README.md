@@ -135,7 +135,7 @@ The engine auto-selects INT8+WMMA (RDNA 3) or INT8-2+ALU (RDNA 2) based on GPU c
 
 What this is NOT
 ```
-NOT quite the same as optiscaler for FSR4 as this DOES NO INJECTION and IT will use TSR (warthunder) MV for FSR4 sharpness.  
+NOT quite the same as optiscaler for FSR4 as this DOES NO INJECTION and IT will use TSR MV for FSR4.  
 Not a GPU driver (uses Mesa RADV)
 Not a Proton/Wine workaround
 Not a PE/DLL loader
