@@ -9,7 +9,7 @@ THIS WILL SHIM NON WINDOWS RDNA2 TO FSR4 AND POSSIBLY FSR 2.1/3/4 FrameGen or at
 
 FSR 4 Spatial&Temporal layer that is compiled with users hardware config.  Turn on and off with 2 created ENV VAR (layers non invasive). ML 4.0+ likely wont need this, yet. RDNA2-4 can use this or VERY SPECIFICALLY if you have dual vulkan device group that you have "honed properly."  Your Rig/BUILD will find your GPU capabilites and create those two environment variables for them.  (if you have new GPU your probably not reading this anyway)
 
-```#1 a SPATIAL FSR4 that will work on PRE RX 6600 ( or at least "some" )```
+```#1 a SPATIAL FSR4 that will work on PRE RX 6600 ( or at least "some" older cards not sure beyond RDNA2)```
 
 ```#2 a TEMPORAL FSR4 that IS based on GENERIC TSR with FRAME GEN "ie" AFMF 1/2+ and REDSTONE but with caveats.```
 
