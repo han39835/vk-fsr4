@@ -15,6 +15,13 @@ FSR 4 Spatial&Temporal layer that is compiled with users hardware config.  Turn 
 
 (i built the REPO to hopefully work for FSR4 REDSTONE cards at least but if you have it native you arent looking for this anyway)
 
+FOR TWO CARDS I RECOMMEND the FOLLOWING (rdna2 engine  rdna3/4+ for OVERLAY i.e. adrenaline in Dx proton)
+```
+# --- RADV perf flags ---
+RADV_PERFTEST=sam,pswave32,rtwave64,cswave32,gewave32,localbos,lowlatencyenc
+# --- RADV experimental (FSR4 path) ---
+RADV_EXPERIMENTAL=rtcps,bfloat16
+```
 
 THE CAVEAT IS if YOU have 1 CARD it will WORK BUT YOU HAVE TO UNDERSTAND WHAT IS OCCURING
 
