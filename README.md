@@ -93,11 +93,11 @@ mkdir -p ~/.local/share/f4-layer
 mkdir -p ~/.local/share/vulkan/implicit_layer.d
 cp build/amd_fidelityfx_upscaler_vk.so ~/.local/share/f4-layer/
 cp VkLayer_fsr4.json ~/.local/share/vulkan/implicit_layer.d/
-```
+
 # Edit the JSON: set library_path to ~/.local/share/f4-layer/amd_fidelityfx_upscaler_vk.so   
 
 Output: build/amd_fidelityfx_upscaler_vk.so
-
+```
 Install
 ```System-wide:
 
