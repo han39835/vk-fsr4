@@ -1,5 +1,9 @@
 # vk-fsr4
 
+about 4 homo faggots wont post this in CACHYos .so im going to call them out.... THIS WILL LAST LONGER THAN CACHYos if you ignore it faggots ENJOY THE FUN HOMOSEXUALS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+I WILL UPDATE THIS UNTIL CACHYos APOLOGIZES OR FAILS!
+
 ```FSR4 WITHOUT Directx or Target GAME Client/Engine menu! AND THEN w/framegen vectors```
 
 Will allow MULTIGPU usage on SINGLE THREADED games if done properly. Proton or VULKAN native but does require work.
