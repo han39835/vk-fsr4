@@ -45,6 +45,8 @@ IT DOESNT MATTER IF THEY ARE ANGRY.... BECAUSE THEY DOUBLE TEAMED US WITH INTEL.
 THIS is NOT INTENDED TO BORK YOUR EAC or ANTICHEAT BUT THE OPPOSITE....
 IF IT DOESNT WORK........ IT WILL NOT EFFECT EAC OR ANTICHEAT!!!!!!!
 
+Game will fail to LAUNCH as its a LAYER and will not affect anticheat.
+
 *EDIT* 
 
 !!!If you want to DUALGPU TWO CARDS... this SHOULD SERIALIZE RENDER card and REDSTONE (WMMA MATRIX [rdna 3/4+] BEYOND 16^3 [3+]) in ADhoc Vulkan open compositors.!!!
