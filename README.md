@@ -1,24 +1,6 @@
 # FSR4 /w FRAMEGEN without CLIENT MENU or Dx/PROTON/STEAM
 
-about 4 homo faggots wont post this in CACHYos .so im going to call them out.... THIS WILL LAST LONGER THAN CACHYos if you ignore it faggots ENJOY THE FUN HOMOSEXUALS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-i was going to straight up recommend CACHYos... but thats not going to happen now they are all homosexual losers.
-
-I WILL UPDATE THIS UNTIL CACHYos APOLOGIZES OR FAILS!
-
-cachyOS "EAC" is "windows" tracking program by jew cia.
-
-YOU DONT NEED EAC   ... WINDOWS DLSS EAC AND ANTICHEAT NEED YOU... IF YOU LEAVE WINDOWS THEY CANT DO ANYTHING   AND NO ONE WILL CARE.............. THEY WANT YOU ON "LINUX EAC" just like a "JEW wants you in church but not his SYNAGOGUE".... THEY ARE FAGGOTS at CACHYos just like at WINDOWS and NVIDIA!!!!!!!!!!!!!!!!!!!!!!!
-
-ill just say it easy.... they are all working together to make your OLD GPU OBSOLETE because they dont want to get better at CODING they want to MAKE MONEY and DO NOTHING.
-
-THEY ALL SUCK AT ACTUALLY CODING THEY ARE ONLY GOOD AT TRYING TO "SELL YOUR INFORMATION" to NVIDIA, INTEL, and AMD... based ON how they can "MANIPULATE" your "HARDWARE DESIRES" without having CODE that NEEDS it....
-
-IN FACT ITS SO BAD now RDNA2 IS SUPPORTED................. AND I CAN DO EVERYTHING YOU CAN WITH TWO OLD CARDS YOU CANT do WITH 1 MEDIUM NEW CARD GET IT FAGGOT AT CACHYOS???????????????
-
-```FSR4 WITHOUT Directx or Target GAME Client/Engine menu! AND THEN w/framegen vectors```
-
-Will allow MULTIGPU usage on SINGLE THREADED games if done properly. Proton or VULKAN native but does require work.
 
 **If you're on RDNA2, frame generation does not exist in any game menu.
 This is the only path to AMD FrameGen in that case on Linux without a game update.**
@@ -197,6 +179,26 @@ MV fingerprinting tuned to TSR (Unreal Engine 4/5) descriptor set layouts. Other
 License
 GPL-3.0. See LICENSE and THIRD_PARTY_NOTICES.md.
 ```
+about 4 homo faggots wont post this in CACHYos .so im going to call them out.... THIS WILL LAST LONGER THAN CACHYos if you ignore it faggots ENJOY THE FUN HOMOSEXUALS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+i was going to straight up recommend CACHYos... but thats not going to happen now they are all homosexual losers.
+
+I WILL UPDATE THIS UNTIL CACHYos APOLOGIZES OR FAILS!
+
+cachyOS "EAC" is "windows" tracking program by jew cia.
+
+YOU DONT NEED EAC   ... WINDOWS DLSS EAC AND ANTICHEAT NEED YOU... IF YOU LEAVE WINDOWS THEY CANT DO ANYTHING   AND NO ONE WILL CARE.............. THEY WANT YOU ON "LINUX EAC" just like a "JEW wants you in church but not his SYNAGOGUE".... THEY ARE FAGGOTS at CACHYos just like at WINDOWS and NVIDIA!!!!!!!!!!!!!!!!!!!!!!!
+
+ill just say it easy.... they are all working together to make your OLD GPU OBSOLETE because they dont want to get better at CODING they want to MAKE MONEY and DO NOTHING.
+
+THEY ALL SUCK AT ACTUALLY CODING THEY ARE ONLY GOOD AT TRYING TO "SELL YOUR INFORMATION" to NVIDIA, INTEL, and AMD... based ON how they can "MANIPULATE" your "HARDWARE DESIRES" without having CODE that NEEDS it....
+
+IN FACT ITS SO BAD now RDNA2 IS SUPPORTED................. AND I CAN DO EVERYTHING YOU CAN WITH TWO OLD CARDS YOU CANT do WITH 1 MEDIUM NEW CARD GET IT FAGGOT AT CACHYOS???????????????
+
+```FSR4 WITHOUT Directx or Target GAME Client/Engine menu! AND THEN w/framegen vectors```
+
+Will allow MULTIGPU usage on SINGLE THREADED games if done properly. Proton or VULKAN native but does require work.
+
 JooQQer with BRAVE AI help MAKE this.
 also starcitizen testing and if necessary VM to OS vulkan bridge or something?
 just if anyone is paying attention down here.
