@@ -21,6 +21,8 @@ FOR TWO CARDS I RECOMMEND the FOLLOWING (rdna2 engine  rdna3/4+ for OVERLAY i.e.
 RADV_PERFTEST=sam,pswave32,rtwave64,cswave32,gewave32,localbos,lowlatencyenc
 # --- RADV experimental (FSR4 path) ---
 RADV_EXPERIMENTAL=rtcps,bfloat16
+
+also elf and some others are applicable for VULKAN NATIVE LINUX titles...
 ```
 
 THE CAVEAT IS if YOU have 1 CARD it will WORK BUT YOU HAVE TO UNDERSTAND WHAT IS OCCURING
