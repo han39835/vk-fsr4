@@ -192,16 +192,19 @@ cachyOS "EAC" is "windows" tracking program by jewish funded cia.
 YOU DONT NEED EAC   ... WINDOWS DLSS EAC AND ANTICHEAT NEED YOU... IF YOU LEAVE WINDOWS THEY CANT DO ANYTHING   AND NO ONE WILL CARE.............. THEY WANT YOU ON "LINUX EAC" just like a
 "JEW wants you in church but not his SYNAGOGUE".... THEY ARE FAGGOTS at CACHYos just like at WINDOWS and NVIDIA!!!!!!!!!!!!!!!!!!!!!!!
 
-ill just say it easy.... they are all working together to make your OLD GPU OBSOLETE because they dont want to get better at CODING they want to MAKE MONEY and DO NOTHING.
+ill just say it easy.... they are all working together to make your OLD GPU OBSOLETE because they dont want to
+get better at CODING they want to MAKE MONEY and DO NOTHING.
 
 ITS NOT POSSIBLE THAT RDNA2 is NOW VIABLE and not before UNLESS THEY DID IT ON PURPOSE and they were afraid.
 
 THE TRUTH IS........... "WMMA" has a dependancy not the other way around.
 THEY Have been selling you 1000$ GPUs "based on fabrication" and its 1000% proven now.
 
-THEY ALL SUCK AT ACTUALLY CODING THEY ARE ONLY GOOD AT TRYING TO "SELL YOUR INFORMATION" to NVIDIA, INTEL, and AMD... based ON how they can "MANIPULATE" your "HARDWARE DESIRES" without having CODE that NEEDS it....
+THEY ALL SUCK AT ACTUALLY CODING THEY ARE ONLY GOOD AT TRYING TO "SELL YOUR INFORMATION" to NVIDIA, INTEL, and AMD... based ON how they can
+"MANIPULATE" your "HARDWARE DESIRES" without having CODE that NEEDS it....
 
-IN FACT ITS SO BAD now RDNA2 IS SUPPORTED................. AND I CAN DO EVERYTHING YOU CAN WITH TWO OLD CARDS YOU CANT do WITH 1 MEDIUM NEW CARD GET IT
+IN FACT ITS SO BAD now RDNA2 IS SUPPORTED................. AND I CAN DO EVERYTHING YOU CAN WITH TWO OLD CARDS
+ YOU CANT do WITH 1 MEDIUM NEW CARD GET IT
 FAGGOT AT CACHYOS???????????????
 
 ```FSR4 WITHOUT Directx or Target GAME Client/Engine menu! AND THEN w/framegen vectors```
