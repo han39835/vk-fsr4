@@ -1,4 +1,4 @@
-# vk-fsr4
+# FSR4 /w FRAMEGEN without CLIENT MENU or Dx/PROTON/STEAM
 
 about 4 homo faggots wont post this in CACHYos .so im going to call them out.... THIS WILL LAST LONGER THAN CACHYos if you ignore it faggots ENJOY THE FUN HOMOSEXUALS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
