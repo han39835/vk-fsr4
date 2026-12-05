@@ -7,6 +7,8 @@ I WILL UPDATE THIS UNTIL CACHYos APOLOGIZES OR FAILS!
 
 YOU DONT NEED EAC   ... WINDOWS DLSS EAC AND ANTICHEAT NEED YOU... IF YOU LEAVE WINDOWS THEY CANT DO ANYTHING   AND NO ONE WILL CARE.............. THEY WANT YOU ON "LINUX EAC" just like a "JEW wants you in church but not his SYNAGOGUE".... THEY ARE FAGGOTS at CACHYos just like at WINDOWS and NVIDIA!!!!!!!!!!!!!!!!!!!!!!!
 
+ill just say it easy.... they are all working together to make your OLD GPU OBSOLETE because they dont want to get better at CODING they want to MAKE MONEY and DO NOTHING.
+
 ```FSR4 WITHOUT Directx or Target GAME Client/Engine menu! AND THEN w/framegen vectors```
 
 Will allow MULTIGPU usage on SINGLE THREADED games if done properly. Proton or VULKAN native but does require work.
