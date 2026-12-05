@@ -82,20 +82,20 @@ menu. This is the only path to AMD FrameGen on Linux without a game update.
 ## Build
 
 ```bash
-git clone --recurse-submodules https://github.com/han39835/vk-fsr4
-cd vk-fsr4
-cmake -B build
-cmake --build build -j$(nproc)   
-```
-Requirements
-```AMD RDNA 2+ (6600 XT, 7600, 7800 XT, 7900 XTX, + etc.)
-Mesa RADV, Vulkan 1.3, shaderInt8, shaderIntegerDotProduct
-C++ compiler (GCC 14+ or Clang 16+), CMake 3.22+
-Build
+# Build
 git clone --recurse-submodules https://github.com/han39835/vk-fsr4
 cd vk-fsr4
 cmake -B build
 cmake --build build -j$(nproc)
+```
+
+# Install
+```mkdir -p ~/.local/share/f4-layer
+mkdir -p ~/.local/share/vulkan/implicit_layer.d
+cp build/amd_fidelityfx_upscaler_vk.so ~/.local/share/f4-layer/
+cp VkLayer_fsr4.json ~/.local/share/vulkan/implicit_layer.d/
+
+# Edit the JSON: set library_path to ~/.local/share/f4-layer/amd_fidelityfx_upscaler_vk.so   
 ```
 
 Output: build/amd_fidelityfx_upscaler_vk.so
