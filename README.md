@@ -138,6 +138,14 @@ Dispatches FSR 4 INT8/INT8-2 SPIR-V on your GPU
 Passes everything else through untouched
 The engine auto-selects INT8+WMMA (RDNA 3) or INT8-2+ALU (RDNA 2) based on GPU capabilities. No manual selection.
 
+IF CRASH Notes
+This layer is implicit — it loads into every Vulkan app when the enable env var is set.
+IF MESA_VK_DEVICE_SELECT and experience a crash at launch, try disabling it for that game:
+(or enumerate BOTH cards at OS or use !after a single GPU device select)
+
+If the game crashes and clearing the env doesn't help, try:
+rm -rf ~/.cache/mesa_shader_cache
+
 What this is NOT
 ```
 NOT quite the same as optiscaler for FSR4 as this DOES NO INJECTION and IT will use TSR MV for FSR4.  
