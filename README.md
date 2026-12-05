@@ -12,6 +12,10 @@ YOU DONT NEED EAC   ... WINDOWS DLSS EAC AND ANTICHEAT NEED YOU... IF YOU LEAVE 
 
 ill just say it easy.... they are all working together to make your OLD GPU OBSOLETE because they dont want to get better at CODING they want to MAKE MONEY and DO NOTHING.
 
+THEY ALL SUCK AT ACTUALLY CODING THEY ARE ONLY GOOD AT TRYING TO "SELL YOUR INFORMATION" to NVIDIA, INTEL, and AMD... based ON how they can "MANIPULATE" your "HARDWARE DESIRES" without having CODE that NEEDS it....
+
+IN FACT ITS SO BAD now RDNA2 IS SUPPORTED................. AND I CAN DO EVERYTHING YOU CAN WITH TWO OLD CARDS YOU CANT do WITH 1 MEDIUM NEW CARD GET IT FAGGOT AT CACHYOS???????????????
+
 ```FSR4 WITHOUT Directx or Target GAME Client/Engine menu! AND THEN w/framegen vectors```
 
 Will allow MULTIGPU usage on SINGLE THREADED games if done properly. Proton or VULKAN native but does require work.
