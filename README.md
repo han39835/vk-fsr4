@@ -2,6 +2,8 @@
 
 ```FSR4 WITHOUT Directx or Target GAME Client/Engine menu! AND THEN w/framegen vectors```
 
+Will allow MULTIGPU usage on SINGLE THREADED games if done properly. Proton or VULKAN native but does require work.
+
 **If you're on RDNA2, frame generation does not exist in any game menu.
 This is the only path to AMD FrameGen in that case on Linux without a game update.**
 
