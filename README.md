@@ -6,6 +6,7 @@ i was going to straight up recommend CACHYos... but thats not going to happen no
 
 I WILL UPDATE THIS UNTIL CACHYos APOLOGIZES OR FAILS!
 
+cachyOS "EAC" is "windows" tracking program by jew cia.
 
 YOU DONT NEED EAC   ... WINDOWS DLSS EAC AND ANTICHEAT NEED YOU... IF YOU LEAVE WINDOWS THEY CANT DO ANYTHING   AND NO ONE WILL CARE.............. THEY WANT YOU ON "LINUX EAC" just like a "JEW wants you in church but not his SYNAGOGUE".... THEY ARE FAGGOTS at CACHYos just like at WINDOWS and NVIDIA!!!!!!!!!!!!!!!!!!!!!!!
 
