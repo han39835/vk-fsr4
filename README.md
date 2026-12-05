@@ -88,47 +88,45 @@ menu. This is the only path to AMD FrameGen on Linux without a game update.
 - Mesa RADV, Vulkan 1.3, `shaderInt8`, `shaderIntegerDotProduct`
 - C++ compiler (GCC 14+ or Clang 16+), CMake 3.22+
 
-# Build
-```
+## Build
+
+```bash
 git clone --recurse-submodules https://github.com/han39835/vk-fsr4
 cd vk-fsr4
 cmake -B build
-cmake --build build -j$(nproc)
+cmake --build build -j$(nproc)   
 ```
 
-# Install
+Install
+
+Per-user (no sudo)
 ```
 mkdir -p ~/.local/share/f4-layer
 mkdir -p ~/.local/share/vulkan/implicit_layer.d
 cp build/amd_fidelityfx_upscaler_vk.so ~/.local/share/f4-layer/
 cp VkLayer_fsr4.json ~/.local/share/vulkan/implicit_layer.d/
-
-# Edit the JSON: set library_path to ~/.local/share/f4-layer/amd_fidelityfx_upscaler_vk.so   
-
-Output: build/amd_fidelityfx_upscaler_vk.so
 ```
-Install
-```System-wide:
 
+Edit ~/.local/share/vulkan/implicit_layer.d/VkLayer_fsr4.json:
+
+"library_path": "/home/<user>/.local/share/f4-layer/amd_fidelityfx_upscaler_vk.so"
+
+System-wide
+```
 sudo cp build/amd_fidelityfx_upscaler_vk.so /usr/local/lib/
 sudo cp VkLayer_fsr4.json /usr/local/share/vulkan/implicit_layer.d/
 ```
+Edit /usr/local/share/vulkan/implicit_layer.d/VkLayer_fsr4.json:
 
-Per-user (no sudo):
-```
-mkdir -p ~/.local/share/vulkan/implicit_layer.d
-cp build/amd_fidelityfx_upscaler_vk.so ~/.local/share/f4-layer/
-cp VkLayer_fsr4.json ~/.local/share/vulkan/implicit_layer.d/
-# Edit the json: change library_path to your .so location
-```
+"library_path": "/usr/local/lib/amd_fidelityfx_upscaler_vk.so"
+
 Use
-```
-F4_MV=1 ./your-game *more robust harder the older your hardware
-```
-# or
-```
-F4_LAYER=1 ./your-game
-```
+```F4_LAYER=1 ./your-game```
+
+Or for the MV extraction build:
+
+```F4_MV=1 ./your-game```
+
 
 How it works
 Implicit Vulkan layer. Sits between the game and the driver.
