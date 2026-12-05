@@ -2,6 +2,8 @@
 
 about 4 homo faggots wont post this in CACHYos .so im going to call them out.... THIS WILL LAST LONGER THAN CACHYos if you ignore it faggots ENJOY THE FUN HOMOSEXUALS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
+i was going to straight up recommend CACHYos... but thats not going to happen now they are all homosexual losers.
+
 I WILL UPDATE THIS UNTIL CACHYos APOLOGIZES OR FAILS!
 
 
