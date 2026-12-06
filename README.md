@@ -179,11 +179,7 @@ MV fingerprinting tuned to TSR (Unreal Engine 4/5) descriptor set layouts. Other
 License
 GPL-3.0. See LICENSE and THIRD_PARTY_NOTICES.md.
 ```
-about 4 homo faggots wont post this in CACHYos .so im going to call them out.... THIS WILL LAST LONGER THAN CACHYos if you ignore it faggots ENJOY THE FUN HOMOSEXUALS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-
-
-I WILL UPDATE THIS UNTIL CACHYos APOLOGIZES OR FAILS!
 
 cachyOS "EAC" is "windows" tracking program by jewish funded cia.
 
