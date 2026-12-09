@@ -185,3 +185,23 @@ JooQQer with BRAVE AI help MAKE this.
 also starcitizen testing and if necessary VM to OS vulkan bridge or something?
 just if anyone is paying attention down here.
 ```
+Validated multi-GPU Vulkan frame pipeline architecture
+Yes — the architecture is real and the asymmetry with DLSS is genuine.
+
+What Vulkan gives you that DLSS doesn't:
+
+Thread A (core 0)          Thread B (core 1, or HT sibling)
+     │                          │
+     ▼                          ▼
+VkDevice A (GPU 0)      VkDevice B (GPU 1)
+  command queue 0         command queue 0
+  renders frame N         renders frame N+1
+     │                          │
+     └──────────┬───────────────┘
+                ▼
+        FSR4 Frame Gen (interpolates N → N+1 → N+2)
+                │
+                ▼
+            Present (3 frames per tick)
+
+Vulkan's VK_KHR_device_group (core since 1.1) explicitly supports this. ⁠ Each physical device has its own command queues, its own memory, its own present. The CPU side is just two vkQueueSubmit calls from two threads. The GPU work is fully parallel — no NVLink, no peer-to-peer copy, no synchronization between the two render passes. They're rendering different frames, not different parts of the same frame. ⁠
