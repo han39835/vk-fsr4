@@ -5,6 +5,8 @@
 **If you're on RDNA2, frame generation does not exist in any game menu.
 This is the only path to AMD FrameGen in that case on Linux without a game update.**
 
+it has come to my attention that the PS5Pro is a hybrid... if you are doing jailbreak stuff and or driver stuff for a PS5pro... this is "likely" to be very very beneficial in some way or another.
+
 THIS WILL SHIM NON WINDOWS RDNA2 TO FSR4 AND POSSIBLY FSR 2.1/3/4 FrameGen or at least AFMF.  It will shim RDNA2 to 3 bidirectional with a slightoffset so all "newer titles" are one way but do benefit from FSR4 FRAME gen with RDNA2 as an ENGINE card.  RDNA2 can render while NEWER card COMPOSITE overlay features  Theoretically this will work on true FSR4 hardware.. but i havnt tested RDNA4.
 
 FSR 4 Spatial&Temporal layer that is compiled with users hardware config.  Turn on and off with 2 created ENV VAR (layers non invasive). ML 4.0+ likely wont need this, yet. RDNA2-4 can use this or VERY SPECIFICALLY if you have dual vulkan device group that you have "honed properly."  Your Rig/BUILD will find your GPU capabilites and create those two environment variables for them.  (if you have new GPU your probably not reading this anyway)
