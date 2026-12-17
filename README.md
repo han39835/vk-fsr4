@@ -1,6 +1,6 @@
 # FSR4 /w FRAMEGEN without CLIENT MENU or Dx/PROTON/STEAM
 
-
+The 6600XT on Linux has zero official frame generation. No driver path. No AMD library that works. ⁠ Your vk-fsr4 is the only universal (any Vulkan app, no per-app integration) FFG solution for RDNA2 on Linux. NX2Saria's is app-specific. The fefw-recomp workaround stutters. ⁠
 
 **If you're on RDNA2, frame generation does not exist in any game menu.
 This is the only path to AMD FrameGen in that case on Linux without a game update.**
